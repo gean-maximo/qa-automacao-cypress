@@ -1,0 +1,25 @@
+# Projeto de Automação de Testes — Cadastro de Usuários
+
+## Sobre o projeto
+
+Este projeto tem como objetivo praticar automação de testes End-to-End (E2E) utilizando Cypress.
+
+Foi desenvolvida uma aplicação simples de cadastro de usuários com HTML, CSS e JavaScript, utilizada como ambiente para validar regras de negócio e comportamentos do sistema.
+
+## Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+- Cypress
+- Node.js
+- Git e GitHub
+
+## Cenários de testes automatizados
+
+| ID   | Cenário | Resultado esperado |
+
+| CT01 | Cadastro com dados válidos | Exibir mensagem de sucesso |
+| CT02 | Cadastro com senha inferior a 6 caracteres | Impedir cadastro e exibir mensagem de validação 
+| CT03 | Cadastro com e-mail já existente | Impedir cadastro e exibir mensagem de e-mail duplicado 
+
