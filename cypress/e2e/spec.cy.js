@@ -43,4 +43,14 @@ describe('Testes de cadastro de usuários', () => {
       cy.get('#mensagem')
         .should('contain.text', 'Este e-mail já está cadastrado!')
     })
+    it('Deve impedir cadastro com campos obrigatórios vazios', () => {
+      cy.visit('http://127.0.0.1:5500/qa-cadastro-usuarios/index.html')
+
+      cy.get('button[type="submit"]').click()
+
+      cy.get('#mensagem')
+        .should('contain.text', 'Preencha todos os campos!')
+    })
+
+
 })
