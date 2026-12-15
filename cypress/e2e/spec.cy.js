@@ -59,6 +59,8 @@ describe('Testes de cadastro de usuários', () => {
       cy.get('#nome').type('Gean QA')
       cy.get('#email').type('gean.com')
       cy.get('#senha').type('123456')
+      
+      cy.get('button[type="submit"]').click()
 
       cy.get('#email').then(($email) => {
         expect($email[0].checkValidity()).to.be.false
